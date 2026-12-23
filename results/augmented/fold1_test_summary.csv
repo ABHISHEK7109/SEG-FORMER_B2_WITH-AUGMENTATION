@@ -1,0 +1,2 @@
+fold,test_images,global_dice,global_iou,mean_image_dice,mean_image_iou
+1,376,0.9118231730183121,0.8379365838431483,0.907266905499447,0.8369103113520524
